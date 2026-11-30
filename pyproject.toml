@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "desktopctl"
+version = "0.1.0"
+description = "Override XDG desktop entries with systemd-style drop-ins"
+requires-python = ">=3.9"
+license = "GPL-3.0-only"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.scripts]
+desktopctl = "desktopctl.cli:main"
+
+[tool.setuptools]
+packages = ["desktopctl"]
